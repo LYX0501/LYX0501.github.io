@@ -1,12 +1,5 @@
-document.querySelectorAll('video[autoplay][data-playback-rate]').forEach(video => {
-  const rate = Number(video.dataset.playbackRate);
-  video.defaultPlaybackRate = rate;
-  video.playbackRate = rate;
-  video.play().catch(() => {}); // Native controls remain available if autoplay is blocked.
-});
-
 // Keep all lightweight previews playing concurrently, including offscreen cards.
-document.querySelectorAll('.paper-video').forEach(video => {
+document.querySelectorAll('.paper-video, .demo-video').forEach(video => {
   video.muted = true;
   video.autoplay = true;
   video.loop = true;
