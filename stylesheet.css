@@ -190,7 +190,7 @@ h2 {
 }
 
 .profile-links a,
-.paper-links a {
+.paper-links a, .paper-links .pending-link {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -557,7 +557,7 @@ span.highlight {
 .paper-authors { font-size: 14px; line-height: 1.7; }
 .paper-venue { margin-top: 4px; font-size: 14px; }
 .paper-links { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 12px; }
-.paper-links a {
+.paper-links a, .paper-links .pending-link {
   padding: 2px 11px;
   background: #edf3fa;
   border: 1px solid #dce7f4;
@@ -566,6 +566,7 @@ span.highlight {
   font-weight: 700;
   line-height: 1.8;
 }
+.paper-links .pending-link { color: #000; }
 .paper-links a:hover { background: #dfeafa; color: #174e89; }
 .hero-copy .name, .hero-copy .profile-links { text-align: left !important; }
 .hero-copy p { margin-left: 0; }
@@ -577,7 +578,7 @@ span.highlight {
   .paper-image, .paper-media { height: 190px; max-width: 440px; width: 100%; margin: 0 auto; }
 }
 @media (max-width:760px) {
-  .paper-links a { padding: 4px 12px; }
+  .paper-links a, .paper-links .pending-link { padding: 4px 12px; }
 }
 
 .experience-section { padding: 24px; }
